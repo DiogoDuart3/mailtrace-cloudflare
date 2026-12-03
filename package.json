@@ -1,0 +1,27 @@
+{
+  "name": "@mailtrace/cloudflare",
+  "version": "0.1.0",
+  "description": "TypeScript library and Cloudflare Worker for email tracking (opens, clicks, deliveries) using Cloudflare Email Sending and D1.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./d1": "./src/d1-store.ts",
+    "./worker": "./src/worker.ts"
+  },
+  "files": [
+    "src",
+    "schema.sql",
+    "wrangler.example.toml",
+    "README.md"
+  ],
+  "keywords": [
+    "cloudflare",
+    "cloudflare-workers",
+    "cloudflare-email",
+    "email-tracking",
+    "d1",
+    "open-tracking",
+    "click-tracking"
+  ]
+}

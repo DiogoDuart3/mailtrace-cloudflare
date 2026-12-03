@@ -1,0 +1,24 @@
+name = "mailtrace-worker"
+main = "src/worker.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+TRACKING_BASE_URL = "https://track.yourdomain.com"
+DEFAULT_FROM = "noreply@yourdomain.com"
+
+# Store secrets via `wrangler secret put APP_SECRET` and `wrangler secret put API_KEY`
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mailtrace"
+database_id = "YOUR_D1_DATABASE_ID"
+
+# Cloudflare Email Service binding (sending emails directly from Workers)
+[[send_email]]
+name = "EMAIL"
+
+# Optional: receive Cloudflare Email Service delivery/bounce/complaint events
+# [[queues.consumers]]
+# queue = "email-events"
+# max_batch_size = 20
+# max_batch_timeout = 5
