@@ -1,4 +1,8 @@
-# `@mailtrace/cloudflare`
+<p align="center">
+  <img src="./docs/logo.jpg" alt="Mailtrace Cloudflare Mascot" width="140" style="border-radius: 24px;" />
+</p>
+
+<h1 align="center">@mailtrace/cloudflare</h1>
 
 Zero-dependency TypeScript library + standalone Cloudflare Worker for **email open tracking, click tracking, and delivery analytics** powered by **Cloudflare Email Sending (`send_email` binding)** and **Cloudflare D1**.
 
